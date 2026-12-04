@@ -245,7 +245,7 @@ a{color:var(--charcoal);text-decoration:none}a:hover{color:var(--charcoal)}
 .lv-1,.lv-2,.lv-3{min-height:0}
 .step{grid-template-columns:40px minmax(0,1fr) auto}.step .step-d{grid-column:2/span 2}
 .hs{height:auto}.hs-in{position:static;height:auto;padding:14vh 0}.track{width:auto;flex-direction:column;gap:16px}.tile{width:auto;aspect-ratio:auto;min-height:260px}
-.hero{min-height:88vh}.nav-links .mag{display:none}
+.hero{min-height:88vh}.hero.hero-compact{min-height:0;padding-top:clamp(140px,22vh,200px)}.nav-links .mag{display:none}
 }
 .prose{max-width:72ch;padding-bottom:16vh;font-size:var(--text-base);line-height:1.65}
 .prose h2{font-size:clamp(22px,2vw,30px);line-height:1.15;font-weight:800;letter-spacing:-.01em;margin:56px 0 16px}
