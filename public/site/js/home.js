@@ -33,7 +33,7 @@ function Home() {
     href: U(h),
     "data-transition": true,
     "data-preview": n === '01' ? 'Website project' : 'Video still',
-    "data-preview-img": n === '01' ? 'site/img/website-project.webp' : 'site/img/video-still.webp'
+    "data-preview-img": n === '01' ? 'site/img/website-project-2.webp' : 'site/img/video-still.webp'
   }, React.createElement("span", {
     className: "ud-num"
   }, n), React.createElement("span", {
