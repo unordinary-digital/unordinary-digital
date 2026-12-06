@@ -4,10 +4,11 @@
 const PROJECTS = [{
   slug: 'the-coffee-station',
   client: 'The Coffee Station',
+  name: 'The Coffee Station (concept)',
   title: 'A proper brew on Rose Lane.',
   summary: 'A logo, brand colours and a homepage for a neighbourhood coffee shop in Liverpool.',
   services: ['Logo', 'Brand identity', 'Website'],
-  location: 'Rose Lane, Liverpool',
+  location: 'Liverpool',
   year: '2026',
   cover: 'site/img/work/the-coffee-station/01-hero.webp',
   coverAlt: 'The Coffee Station homepage, with the headline "Your stop for a proper brew" next to a loyalty card',

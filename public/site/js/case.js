@@ -35,7 +35,7 @@ function Case() {
   }, "Our work")), React.createElement("h1", {
     className: "post-title",
     "data-split": true
-  }, React.createElement(Dot, null, p.client)), React.createElement("p", {
+  }, React.createElement(Dot, null, p.name || p.client)), React.createElement("p", {
     className: "case-lead",
     "data-reveal": true,
     style: {

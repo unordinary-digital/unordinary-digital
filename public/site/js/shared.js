@@ -2,7 +2,7 @@ const UD = window.UnordinaryDigitalDesignSystem_709a4c;
 const HIDDEN = [];
 const U = h => h === 'index.html' ? '/' : (h || '').replace(/^([a-z-]+)\.html/, '/$1');
 const SERVICES = [['podcast.html', 'Podcast editing'], ['social.html', 'Social media'], ['graphic.html', 'Graphic design'], ['print.html', 'Print design'], ['google-business-profile.html', 'Google Business Profile'], ['assistant.html', 'unordinary.assistant']].filter(([h]) => !HIDDEN.includes(h));
-const NAV = [['website.html', 'Website'], ['video.html', 'Video & Motion'], ...SERVICES, ['liverpool.html', 'Liverpool'], ['/blog/', 'Blog'], ['contact.html', 'Contact']];
+const NAV = [['website.html', 'Website'], ['video.html', 'Video & Motion'], ...SERVICES, ['liverpool.html', 'Liverpool'], ['/work/', 'Work'], ['/blog/', 'Blog'], ['contact.html', 'Contact']];
 const MENU = [['website.html', 'Website'], ['video.html', 'Video & Motion']];
 const getTheme = () => document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
 function useTheme() {
@@ -138,6 +138,10 @@ function Nav({
     className: current === h ? 'is-current' : '',
     "data-transition": true
   }, l)))), React.createElement("a", {
+    className: 'nl' + (current === 'work.html' ? ' is-current' : ''),
+    href: "/work/",
+    "data-transition": true
+  }, "Work"), React.createElement("a", {
     className: 'nl' + (current === 'contact.html' ? ' is-current' : ''),
     href: "/contact",
     "data-transition": true
@@ -168,6 +172,10 @@ function Nav({
     className: current === h ? 'is-current' : '',
     "data-transition": true
   }, l))), React.createElement("a", {
+    href: "/work/",
+    className: current === 'work.html' ? 'is-current' : '',
+    "data-transition": true
+  }, "Work"), React.createElement("a", {
     href: "/contact",
     className: current === 'contact.html' ? 'is-current' : '',
     "data-transition": true
