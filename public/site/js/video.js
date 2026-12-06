@@ -9,7 +9,7 @@ function FinalCut() {
   }, React.createElement("div", {
     className: "fc-bg"
   }, React.createElement("img", {
-    src: "site/img/final-cut-bg.webp",
+    src: "site/img/final-cut-allie.webp",
     alt: ""
   })), React.createElement("div", {
     className: "fc-in wrap"
