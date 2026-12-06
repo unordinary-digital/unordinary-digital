@@ -108,7 +108,7 @@ function Nav({
     className: "nav-logo"
   }, React.createElement("img", {
     src: navLogo,
-    alt: "unordinary. digital"
+    alt: "unordinary.digital"
   })), React.createElement("nav", {
     className: "nav-links"
   }, MENU.map(([h, l]) => React.createElement("a", {
@@ -312,7 +312,7 @@ function Finale({
   }, React.createElement("img", {
     className: "foot-logo",
     src: dark ? 'site/logo-charcoal.png' : 'site/logo-white.png',
-    alt: "unordinary. digital"
+    alt: "unordinary.digital"
   })), React.createElement("p", {
     className: "foot-line"
   }, "A Liverpool digital studio. Websites, video and the stuff around them.")), React.createElement("div", {
@@ -343,7 +343,7 @@ function Finale({
     className: "foot-small wrap"
   }, React.createElement("span", {
     className: "foot-legal"
-  }, React.createElement("span", null, "\xA9 2026 unordinary. digital"), React.createElement("a", {
+  }, React.createElement("span", null, "\xA9 2026 unordinary.digital"), React.createElement("a", {
     href: "/privacy",
     "data-transition": true
   }, "Privacy policy"), React.createElement("button", {

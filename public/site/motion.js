@@ -1,4 +1,4 @@
-/* unordinary. digital motion library. Attribute-driven; respects prefers-reduced-motion.
+/* unordinary.digital motion library. Attribute-driven; respects prefers-reduced-motion.
 data-split[="repeat"]   word-by-word headline reveal on enter
 data-reveal[="repeat"]  fade + rise on enter
 data-parallax="0.15"    scroll parallax (relative to parent)

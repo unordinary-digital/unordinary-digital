@@ -1,5 +1,7 @@
 // Blog posts, newest first. Each post also has its own page at
 // blog/<slug>.html holding the full article (see blog/phone-video-tips.html).
+// When you add a post, also add it to the hidden list and the Blog schema in
+// blog/index.html, and to sitemap.xml.
 const POSTS = [{
   slug: 'how-to-set-up-your-phone-camera-for-video',
   title: 'How to set up your phone camera for the best possible video',
